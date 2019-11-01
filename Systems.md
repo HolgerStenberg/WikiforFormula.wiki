@@ -5,5 +5,5 @@ Wheels and Suspension
 Aero
 Tractive System
 Brakes
-Cockpit
+Cockpit(https://github.com/HolgerStenberg/WikiforFormula/wiki/Cockpit)
 Chassis 
