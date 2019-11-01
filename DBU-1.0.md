@@ -2,8 +2,8 @@ This is dbu 1.0
 
 ## Mechanical
 **Structure**  
-this is how it looks geometrically
-**Interface with steering**
+this is how it looks geometrically  
+**Interface with steering**  
 foo bar baz
 
 ## Electrical
