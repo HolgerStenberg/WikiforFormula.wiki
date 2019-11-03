@@ -3,4 +3,5 @@
 * Cars
 * Competition
 * General Info  
-* Legend  
+* [Legend](https://github.com/HolgerStenberg/WikiforFormula/wiki/Legend
+)  
