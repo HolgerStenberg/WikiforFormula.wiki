@@ -41,6 +41,13 @@ Since TSAL is a **safety critical system**, and therefore has to be "bullet proo
 **HV Guard 1.0**  
 **RX/TX Connection protocol 1.0**
 
+### System testing procedure: 
+
+### Change/event log: 
+
+### Problems with suggested solutions: 
+
+### Future design proposals:
 
 
   
